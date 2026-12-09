@@ -1,4 +1,6 @@
 # 07 rsr spatial plus
+library(mgcv)
+if (!exists("sim_data")) source("R/06_spatial_confounding.R")
 ols <- lm(Y ~ X, data = sim_data)
 
 spatial <- gam(
