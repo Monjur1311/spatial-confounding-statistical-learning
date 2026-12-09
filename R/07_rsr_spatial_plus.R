@@ -118,6 +118,8 @@ abline(
   col = "red",
   lwd = 2,
   lty = 2
+)
+
 stopifnot(isTRUE(all.equal(unname(beta_rsr), unname(coef(ols)["X"]), tolerance = 1e-7)))
 
 write.csv(results, "outputs/tables/07_rsr_spatial_plus_results.csv", row.names = FALSE)
