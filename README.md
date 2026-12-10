@@ -34,7 +34,7 @@ The main spatial analysis does not require external data. For optional Job Corps
 - `outputs/`: generated PDF plots, CSV tables and session information
 
 ## Limitations and next steps
-This is an exploratory methodological portfolio, not a published study. Repeat simulations across confounding strengths and spatial scales; report empirical bias, variance, RMSE and interval coverage. SAR coefficients are not directly comparable to marginal impacts. The RSR implementation uses the GAM smoothing parameter as a teaching choice. The full pipeline (`run_all.R`) was executed end to end in R 4.3.3 without errors; sections 01–02 were checked with a synthetic stand-in for `dataJC.csv` because the real file is not redistributed. Generated figures, tables and `session-info.txt` are in `outputs/`.
+This is an exploratory methodological portfolio, not a published study. Repeat simulations across confounding strengths and spatial scales; report empirical bias, variance, RMSE and interval coverage. SAR coefficients are not directly comparable to marginal impacts. The RSR implementation uses the GAM smoothing parameter as a teaching choice. The full pipeline (`run_all.R`) was executed end to end in R 4.3.3 without errors; sections 01–02 were run on the Job Corps data (`dataJC.csv`, not redistributed). Generated figures, tables and `session-info.txt` are in `outputs/`.
 
 ## Reference
 Dupont, E., Wood, S. N., & Augustin, N. H. (2022). Spatial+: A novel approach to spatial confounding. *Biometrics*, 78, 1279–1290. https://doi.org/10.1111/biom.13656
